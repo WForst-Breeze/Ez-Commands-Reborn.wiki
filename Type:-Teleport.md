@@ -8,6 +8,6 @@ Usage: `/dimension <dimension>`
 * the_end: Teleport to the end.
 
 *Equivalent Minecraft command:*  
-* */execute as @p in minecraft:overworld run teleport ~ ~1 ~*  
-* */execute as @p in minecraft:the_nether run teleport ~ ~1 ~*  
-* */execute as @p in minecraft:the_end run teleport ~ ~1 ~*  
+* */execute as @p in minecraft:overworld run teleport* *~* *~1* *~*  
+* */execute as @p in minecraft:the_nether run teleport* *~* *~1* *~*  
+* */execute as @p in minecraft:the_end run teleport* *~* *~1* *~*  
