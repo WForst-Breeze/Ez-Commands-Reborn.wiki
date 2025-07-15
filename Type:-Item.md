@@ -19,6 +19,7 @@
 ### /sword
 **Give yourself a diamond sword with specific type of senchentment.**  
 Usage: `/sword <type>`  
+
 `<type>`:  
 * 0: A diamond sword with sharpness.
 * 1: A diamond sword with looting.
@@ -32,6 +33,7 @@ Usage: `/sword <type>`
 ### /potion
 **Give yourself a potion with many effets.**  
 Usage: `/potion <type> <is_splash>`  
+
 `<type>`:  
 * positive: Potion with negative effects.
 * negative: Potion with negative effects.
